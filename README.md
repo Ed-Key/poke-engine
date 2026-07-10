@@ -2,6 +2,12 @@
 
 An engine for searching through Pokémon battles (singles only).
 
+Detached fork of [pmariglia/poke-engine](https://github.com/pmariglia/poke-engine),
+which deserves credit for the core battle mechanics and search framework. This
+repository adds the pieces used by [Showdown Copilot](https://github.com/Ed-Key/showdown-stack):
+PIMC workers with heuristic priors, a neural (Metamon/Kakuna) policy prior at the
+search root with a zero-effect move mask, search instrumentation, and an Axum server.
+
 **This is not a perfect engine**
 
 This battle engine is meant to capture important aspects of Pokémon for the purposes of competitive single battles.
